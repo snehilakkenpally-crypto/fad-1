@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "name": "Aarav",
+        "marks": {
+            "math": 85,
+            "science": 90,
+            "english": 88
+        },
+        "total": 263,
+        "average": 87.67,
+        "grade": "A",
+        "contact_info": {
+            "email": "N/A",
+            "city": "N/A"
+        }
+    },
+    {
+        "id": 2,
+        "name": "Diya",
+        "marks": {
+            "math": 72,
+            "science": 68,
+            "english": 75
+        },
+        "total": 215,
+        "average": 71.67,
+        "grade": "B",
+        "contact_info": {
+            "email": "N/A",
+            "city": "N/A"
+        }
+    },
+    {
+        "id": 3,
+        "name": "Rohan",
+        "marks": {
+            "math": 95,
+            "science": 92,
+            "english": 96
+        },
+        "total": 283,
+        "average": 94.33,
+        "grade": "A+",
+        "contact_info": {
+            "email": "N/A",
+            "city": "N/A"
+        }
+    }
+]
